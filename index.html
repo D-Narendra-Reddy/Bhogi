@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Bhogi 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&family=Playfair+Display:ital,wght@1,600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Intro Overlay -->
+    <div id="intro-overlay" class="intro-overlay">
+        <div class="intro-content">
+            <h2>What do you want to let go?</h2>
+            <p class="instruction-sub">Select the burdens you wish to burn in the holy fire 🔥</p>
+
+            <div class="options-grid" id="options-grid">
+                <button class="option-chip" data-value="Negativity">Negativity</button>
+                <button class="option-chip" data-value="Fear">Fear</button>
+                <button class="option-chip" data-value="Bad Habits">Bad Habits</button>
+                <button class="option-chip" data-value="Procrastination">Procrastination</button>
+                <button class="option-chip" data-value="Stress">Stress</button>
+                <button class="option-chip" data-value="Doubt">Doubt</button>
+            </div>
+
+            <input type="text" id="custom-burden" class="custom-input" placeholder="+ Type your own..." />
+
+            <button id="proceed-btn" class="primary-btn disabled">Let it Go</button>
+        </div>
+    </div>
+
+    <div class="app-container hidden-initially">
+        <!-- Header / Greeting -->
+        <header class="main-header">
+            <h1 class="title">Happy <span class="text-gradient">Bhogi Harshi</span></h1>
+            <p class="subtitle">Discard the old, welcome the new</p>
+        </header>
+
+        <!-- Main Content Wrapper -->
+        <div class="main-content">
+            <!-- Left Side Message -->
+            <div class="message-container glass-card">
+                <h3>ప్రియమైన పత్రీ హర్షిత Ji,</h3>
+                <p>మంగళకరమైన ఈ సంక్రాంతి పండుగ శుభవేళ.. మీకు, మీ కుటుంబ సభ్యులకు నా హృదయపూర్వక శుభాకాంక్షలు
+                    తెలియజేస్తున్నాను.</p>
+                <p>సూర్యుడి గమనంలో వచ్చే మార్పు కొత్త వెలుగులకు ఎలా నాంది పలుకుతుందో, ఈ సంక్రాంతి మీ జీవితాల్లో కూడా
+                    సరికొత్త ఆశయాలను, ఉన్నతమైన లక్ష్యాలను నింపాలని కోరుకుంటున్నాను.</p>
+                <p>ఈ పండుగ మన దేశవ్యాప్తంగా వివిధ పేర్లతో, రకరకాల సంప్రదాయాలతో జరుపుకున్నా.. మనందరినీ కలిపి ఉంచే
+                    ఆత్మీయత, మనం పంచుకునే ఆనందం మాత్రం ఒక్కటే.</p>
+                <p>ముఖ్యంగా, ఈ పండుగ మన అన్నదాతలది. నిరంతరం శ్రమిస్తూ దేశానికి అన్నం పెట్టే మన రైతు సోదరులకు కృతజ్ఞతలు
+                    తెలుపుకునే పవిత్ర సమయమిది.</p>
+                <p>ఈ మకర సంక్రాంతి మీ జీవితంలో కొత్త ఆత్మవిశ్వాసాన్ని నింపాలని, మీ భవిష్యత్తు ఎల్లప్పుడూ సానుకూలతతో,
+                    ప్రకాశవంతంగా ఉండాలని ఆకాంక్షిస్తున్నాను.</p>
+                <br>
+
+                <p>మీ స్నేహితుడు</p>
+                <p>𝙉𝙖𝙧𝙚𝙣𝙙𝙧𝙖</p>
+            </div>
+
+            <!-- Main Interactive Area -->
+            <main class="bonfire-section">
+                <div class="fire-pit-container">
+                    <!-- Canvas for Fire Particles -->
+                    <canvas id="fire-canvas"></canvas>
+
+                    <!-- Wood Pile Visuals -->
+                    <div class="wood-pile" id="wood-target">
+                        <div class="log log-1"></div>
+                        <div class="log log-2"></div>
+                        <div class="log log-3"></div>
+                        <div class="log log-4"></div>
+                        <div class="log log-5"></div>
+                    </div>
+                </div>
+
+
+
+                <!-- Interaction Zone -->
+                <div class="interaction-zone" id="interaction-zone">
+                    <p class="instruction-text" id="instruction-text">Drag the matchstick to light the bonfire via mouse
+                        or
+                        touch 🔥</p>
+
+                    <div class="matchstick-container" id="match-container">
+                        <div class="matchstick" id="matchstick" draggable="true">
+                            <div class="match-head"></div>
+                            <div class="match-stick"></div>
+                            <div class="flame-tip hidden"></div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+        <!-- End Main Content Wrapper -->
+
+        <footer class="rangoli-footer">
+            <div class="rangoli-pattern"></div>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
